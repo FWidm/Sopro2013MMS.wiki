@@ -30,3 +30,4 @@ Fabian:
 *     Adminbereich (evtl. bugs, muss noch mehr in der Tiefe getestet werden)
 *     Login inkl. hashed Passwort und zufallsgeneriertem Passwort
 *     template-start und dazugehörige Beans
+*     Dezernat akzeptieren von noch nicht akzeptierten Fächern und Anzeigen der einzelnen Felder
