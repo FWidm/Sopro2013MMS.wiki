@@ -11,4 +11,4 @@
 1. robin.redakteur@uni-ulm.de - C6r5a6cDsU
 
 ## Dekan
-1. dennis.dekan@uni-ulm.de - if6IpquxY
+1. dennis.dekan@uni-ulm.de - if6IpquxYo
