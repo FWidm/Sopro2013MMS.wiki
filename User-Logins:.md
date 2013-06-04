@@ -3,13 +3,14 @@
 
 ## Modulverantwortliche
 1. markus.modulverantwortlicher@uni-ulm.de - aPdeHN338q
-2. 
-3. 
-4. 
-5. 
+2. max.modulverantwortlicher@uni-ulm.de - jEyxn27X8O
+3. marianne.modulverantwortlicher@uni-ulm.de - PiEuN46Ilv
+4. michael.modulverantwortlicher@uni-ulm.de - 1rUXVyc01M
+5. mo.modulverantwortlicher@uni-ulm.de - O5J5b8J308
 
 ## Dezernat
 1. daniel.dezernat@uni-ulm.de - 70JpvK601e
+2. detlef.dezernat@uni-ulm.de - W73gVaaE1E
 
 ## Redakteure
 1. robin.redakteur@uni-ulm.de - C6r5a6cDsU
