@@ -1,12 +1,14 @@
 ## Admins
-1. adam.admin@uni-ulm.de - F01N2q1iiY
+1. adam.admin@uni-ulm.de - lK03hkf128
+2. alex.admin@uni-ulm.de - 4DWS820Gbq
 
 ## Modulverantwortliche
-1. markus.modulverantwortlicher@uni-ulm.de - aPdeHN338q
+1. markus.modulverantwortlicher@uni-ulm.de - h2L50KM668
 2. max.modulverantwortlicher@uni-ulm.de - jEyxn27X8O
 3. marianne.modulverantwortlicher@uni-ulm.de - PiEuN46Ilv
 4. michael.modulverantwortlicher@uni-ulm.de - 1rUXVyc01M
 5. mo.modulverantwortlicher@uni-ulm.de - O5J5b8J308
+6. marina.modulverantwortlicher@uni-ulm.de - 7f21GgOGE1
 
 ## Dezernat
 1. daniel.dezernat@uni-ulm.de - 70JpvK601e
