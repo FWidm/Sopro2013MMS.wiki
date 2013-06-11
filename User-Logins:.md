@@ -1,5 +1,5 @@
 ## Admins
-1. adam.admin@uni-ulm.de - Pjo26a88lQ
+1. adam.admin@uni-ulm.de - F01N2q1iiY
 
 ## Modulverantwortliche
 1. markus.modulverantwortlicher@uni-ulm.de - aPdeHN338q
