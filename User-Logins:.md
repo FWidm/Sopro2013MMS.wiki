@@ -13,7 +13,7 @@
 2. detlef.dezernat@uni-ulm.de - W73gVaaE1E
 
 ## Redakteure
-1. robin.redakteur@uni-ulm.de - C6r5a6cDsU
+1. robin.redakteur@uni-ulm.de - 504Hg5CF22
 2. richard.redakteur@uni-ulm.de - rUf4Cc5v2C
 3. rolfgang.redakteur@uni-ulm.de - 045nQ8CyuM
 4. rabarbara.redakteur@uni-ulm.de - V4BkgVNwG3
