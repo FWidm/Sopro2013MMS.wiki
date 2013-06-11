@@ -20,3 +20,4 @@
 
 ## Dekan
 1. dennis.dekan@uni-ulm.de - if6IpquxYo
+2. dominik.dekan@uni-ulm.de - p102se1g1v
