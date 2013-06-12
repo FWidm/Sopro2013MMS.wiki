@@ -1,6 +1,5 @@
 ## Admins
-1. adam.admin@uni-ulm.de - lK03hkf128
-2. alex.admin@uni-ulm.de - 4DWS820Gbq
+1. adam.admin@uni-ulm.de - 5qQ0B8kpQT
 
 ## Modulverantwortliche
 1. markus.modulverantwortlicher@uni-ulm.de - aPdeHN338q
@@ -22,4 +21,3 @@
 
 ## Dekan
 1. dennis.dekan@uni-ulm.de - if6IpquxYo
-2. dominik.dekan@uni-ulm.de - p102se1g1v
