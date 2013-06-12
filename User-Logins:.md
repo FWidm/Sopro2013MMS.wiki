@@ -1,4 +1,5 @@
-## PLEASE DO **NOT** CHANGE!
+## IMPORTANT
+Please, do **not** change!
 
 ## Admins
 1. adam.admin@uni-ulm.de - 5qQ0B8kpQT
