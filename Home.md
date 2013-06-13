@@ -5,9 +5,9 @@ Welcome to the Sopro2013MMS wiki!
 Sopro2013MMS
 ============
 * Startseite - Danilo Krummrich
-* Modulverantwortlicher - Jonas Kraus
-* Redakteur - Patrick Szauer
-* Dezernat II - Taras Kraenzle
+* Modulverantwortlicher - Jonas Kraus & Danilo Krummrich
+* Redakteur - Jonas Kraus & Danilo Krummrich
+* Dezernat II - Fabian Widmann
 * Dekan - Matthias Mak
 * PdfGenerator - Fabian Widmann
 
@@ -22,11 +22,16 @@ Jeder:
 Matthias Mak & Jonas Kraus:
 *     Anlegen der DB
 
-Danilo:
+Danilo Krummrich:
 *     bereitstellen einer ext. DB
 *     template-start und dazugehörige Beans
 
-Fabian:
+Jonas Kraus & Danilo Krummrich:
+*     Modulverantwortlicher
+*     Redakteur
+*     Edit & Notifications
+
+Fabian Widmann:
 *     Adminbereich (evtl. bugs, muss noch mehr in der Tiefe getestet werden)
 *     Login inkl. hashed Passwort und zufallsgeneriertem Passwort
 *     template-start und dazugehörige Beans
