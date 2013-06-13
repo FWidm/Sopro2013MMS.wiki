@@ -10,6 +10,7 @@ Sopro2013MMS
 * Dezernat II - Fabian Widmann
 * Dekan - Matthias Mak
 * PdfGenerator - Fabian Widmann
+* Testing - Taras Kränzle & Patrick Szauer
 
 ***
 
