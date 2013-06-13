@@ -35,5 +35,8 @@ Jonas Kraus & Danilo Krummrich:
 Fabian Widmann:
 *     Adminbereich (evtl. bugs, muss noch mehr in der Tiefe getestet werden)
 *     Login inkl. hashed Passwort und zufallsgeneriertem Passwort
-*     template-start und dazugehörige Beans
+*     Email & PDF -Generator
 *     Dezernat akzeptieren von noch nicht akzeptierten Fächern und Anzeigen der einzelnen Felder
+
+Matthias Mak:
+*     Dekan inkl. Access
