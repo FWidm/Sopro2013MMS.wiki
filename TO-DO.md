@@ -1,5 +1,6 @@
 * update von notifications, wenn empfangen (Jonas)
-* Äderungen rot markieren (vlt)
+* Äderungen rot markieren (vlt) (jonas)
+* CSS Fehler entfernen und weiter anpassen (jonas)
 * modulemanual download (Fabi)
 * rückgängig machen button (wichtig!)
 * rechte (Matthias)
