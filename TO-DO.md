@@ -1,4 +1,5 @@
 * update von notifications, wenn empfangen (Jonas)
+* anpassen von isRead auf sender und empfänger seite (jonas)
 * Äderungen rot markieren (vlt) (jonas)
 * CSS Fehler entfernen und weiter anpassen (jonas)
 * modulemanual download (Fabi)
