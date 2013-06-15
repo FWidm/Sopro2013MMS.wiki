@@ -1,13 +1,13 @@
 # Es fehlt noch bis Dienstag:
-• Komponentendiagramm fabi?
-• Tests/ Reviews taras und patrick
-• aktueller Projektplan /tagebuch taras
-• Installationsanleitung taras?
-• Textuelle Beschreibung der Gesamtkonzeption ?
-• neues Pflichtenheft? taras
+* • Komponentendiagramm fabi?
+* • Tests/ Reviews taras und patrick
+* • aktueller Projektplan /tagebuch taras
+* • Installationsanleitung taras?
+* • Textuelle Beschreibung der Gesamtkonzeption ?
+* • neues Pflichtenheft? taras
 
-• zusammenspiel akteure? danilo jonas fabi?
-• Punkte der Liste vom Ömer? alle?
+* • zusammenspiel akteure? danilo jonas fabi?
+* • Punkte der Liste vom Ömer? alle?
 
 
 Welcome to the Sopro2013MMS wiki!
