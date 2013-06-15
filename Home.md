@@ -1,4 +1,4 @@
-# Es fehlt noch bis Dienstag:
+## # Es fehlt noch bis Dienstag:
 *  Komponentendiagramm fabi?
 *  Tests/ Reviews taras und patrick
 *  aktueller Projektplan /tagebuch taras
