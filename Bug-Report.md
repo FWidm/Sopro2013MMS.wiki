@@ -2,4 +2,8 @@
 
 * **Redakteur:** Nachrichten entfernen/widerrufen klappt nicht bzw erst nach seiten update **Fixed**
 
+* **Dezernat:** Die Auswahl einer Notification aus dem Table klappt nicht auf anhieb. **Fixed**
+
+* **Generell:** Ungelesene Nachrichten im Growl anzeigen
+
 * **Modulverantwortlicher:** Nachrichten werden nicht gleich im growl angezeigt
