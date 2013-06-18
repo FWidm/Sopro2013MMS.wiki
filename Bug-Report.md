@@ -9,3 +9,5 @@
 * **Modulverantwortlicher:** Nachrichten werden nicht gleich im growl angezeigt
 
 * **Modulver./Redakteur:** Im Nachrichten Tab wird das Layout verschoben wenn das Table getoggled wird
+
+* **Dezernat:** Beim Version zurücksetzten tritt der slide effekt nur einmal auf
