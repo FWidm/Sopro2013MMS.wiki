@@ -7,3 +7,5 @@
 * **Generell:** Ungelesene Nachrichten im Growl anzeigen
 
 * **Modulverantwortlicher:** Nachrichten werden nicht gleich im growl angezeigt
+
+* **Modulver./Redakteur:** Im Nachrichten Tab wird das Layout verschoben wenn das Table getoggled wird
