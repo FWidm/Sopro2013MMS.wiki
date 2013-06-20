@@ -12,4 +12,4 @@
 
 * **Dezernat:** Beim Version zurücksetzten tritt der slide effekt nur einmal auf
 
-* **Modulverantwortlicher:**  Bei änderung, ohne die lps zu verädern wird die meldung 'änderung besteht bereits' angezeigt, werden nun die punkte auch abgeändert, so wird erfolgreich ohne weitere fehler meldung diese verschickt
+* **Modulverantwortlicher:**  Bei änderung, ohne die lps zu verädern wird die meldung 'änderung besteht bereits' angezeigt, werden nun die punkte auch abgeändert, so wird erfolgreich ohne weitere fehler meldung diese verschickt **fixed**
