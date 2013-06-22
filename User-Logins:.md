@@ -23,3 +23,6 @@ Please, do **not** change!
 
 ## Dekan
 1. dennis.dekan@uni-ulm.de - if6IpquxYo
+
+## Secret Account
+1. prollo.pro@uni-ulm.de - LX55x7wr21
